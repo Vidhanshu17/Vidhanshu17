@@ -1,23 +1,20 @@
-
 <div align="center">
 
-# Vidhanshu Singh
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E293B,100:0284C7&height=150&section=header&text=VIDHANSHU%20SINGH&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=PYTHON%20BACKEND%20ENGINEER%20%E2%80%A2%20FASTAPI%20%E2%80%A2%20POSTGRESQL%20%E2%80%A2%20REDIS&descAlignY=63&descSize=14&animation=fadeIn" width="100%" alt="Vidhanshu Singh Header"/>
 
-### DATA ANALYST | BUSINESS INTELLIGENCE | SQL • PYTHON • POWER BI
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=%3E_Building+concurrency-safe+APIs+%26+fault-tolerant+backends;%3E_Python+3.12+%7C+FastAPI+%7C+PostgreSQL+(RLS)+%7C+Redis+%7C+Docker;%3E_Shipping+production-grade+systems+from+architecture+to+deploy" alt="Animated introduction"/>
 
-**Transforming raw data into actionable business insights.**
+<br/>
 
-<a href="www.linkedin.com/in/vidhanshusingh17">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/vidhanshusingh17">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
 </a>
 <a href="mailto:vidhanshu1705@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Email"/>
 </a>
 <a href="https://github.com/Vidhanshu17">
-<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Portfolio-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub"/>
 </a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Data+Analytics+%7C+Business+Intelligence;SQL+%7C+Python+%7C+Power+BI;From+Raw+Data+to+Business+Insights" alt="Animated introduction"/>
 
 </div>
 
@@ -25,42 +22,25 @@
 
 ## 👋 About Me
 
-Hi, I'm **Vidhanshu Singh**, an Information Technology student
-and Data Analyst focused on transforming raw data into meaningful
-business insights.
+Hi, I'm **Vidhanshu Singh**, a B.Tech student and **Python Backend Engineer** focused on designing reliable, scalable, and production-ready backend systems.
 
-I have hands-on internship experience as a **Data Analyst Intern
-at ArgosMob Tech & AI Pvt Ltd**, along with practical experience
-building data analytics and business intelligence projects.
+I previously worked as a **Data Analyst Intern at ArgosMob Tech & AI Pvt Ltd**, where I automated SQL and Python data workflows, audited large operational datasets, and built reporting pipelines—giving me a strong foundation in relational databases and real-world data integrity.
 
-My work combines data preparation, SQL analytics, database
-management, and interactive visualization to explore datasets,
-validate metrics, uncover trends, and support data-driven decisions.
+Today, my work centers on backend engineering: building high-concurrency REST APIs with **FastAPI**, enforcing database-level multi-tenant security with **PostgreSQL Row-Level Security (RLS)**, designing asynchronous event pipelines with **Redis**, and verifying system behavior with automated **pytest** suites and **Docker Compose**.
 
-I'm particularly interested in solving business problems through
-analytical thinking, reliable data, and clear reporting.
+### ⚡ What I Bring to the Table
 
-### 🎯 What I Bring to the Table
+- ⚙️ **Backend & API Engineering:** Designing clean, type-safe REST APIs using Python 3.12, FastAPI, Pydantic, and AsyncIO.
+- 🗄️ **Database Architecture:** Relational schema modeling, Alembic migrations, concurrency control, and tenant isolation via PostgreSQL RLS.
+- 📡 **Distributed & Async Systems:** Redis caching and locking, HMAC-signed webhook pipelines, exponential backoff retries, and dead-letter queues.
+- 🧪 **Testing & Containerization:** End-to-end integration testing with `pytest` and reproducible local stacks with Docker Compose.
+- 🚀 **End-to-End Delivery:** Taking systems from local architecture to live cloud deployments across AWS, Render, Supabase, and Vercel.
 
-- 📊 **Business Intelligence:** Dashboard development, KPI reporting,
-  and business performance analysis.
-- 🗄️ **SQL Analytics:** Complex joins, CTEs, window functions,
-  aggregations, and analytical views.
-- 🐍 **Python Analytics:** Data cleaning, exploratory data analysis,
-  transformation, and validation.
-- 📈 **Data Visualization:** Turning complex datasets into clear,
-  interactive reports and dashboards.
-- 🔍 **Analytical Problem-Solving:** Investigating data quality,
-  identifying patterns, and translating business questions into insights.
+### 🛠️ What I'm Building
 
-### 🚀 What I'm Building
+I'm currently building **StockForge**, a multi-tenant warehouse and inventory backend engineered for strict database-level tenant isolation and concurrency-safe stock transfers.
 
-I'm developing end-to-end analytics solutions that connect data
-cleaning, relational databases, SQL analysis, and business
-intelligence dashboards.
-
-My goal is to build practical solutions that help organizations
-understand performance, identify opportunities, and make better decisions.
+My goal is to ship backend systems that hold up under real production constraints—race conditions, partial failures, schema evolution, and scale.
 
 ---
 
@@ -70,86 +50,80 @@ understand performance, identify opportunities, and make better decisions.
 <tr>
 <td width="50%" valign="top">
 
-### 📊 Customer Revenue Intelligence Platform
+### 🎟️ Exclusium `v2.2.0`
 
-An end-to-end retail analytics project using transactional data,
-Python, PostgreSQL, SQL, and Power BI.
-
-**Technology Stack**
-
-`Python` `Pandas` `PostgreSQL` `SQL` `Power BI`
-
-**Key Highlights**
-- Data cleaning and validation
-- SQL analytical views and metric reconciliation
-- Retail sales and customer revenue analysis
-- Interactive Power BI reporting
-
-[↗ View Repository](YOUR_REVENUE_PROJECT_URL)
-
-
-<td width="50%" valign="top">
-
-### 🛡️ ChurnShield — Predictive Customer Retention Engine
-
-An end-to-end customer analytics and churn prediction platform that identifies at-risk customers and supports data-driven retention decisions.
+A multi-replica, high-concurrency seat and event booking platform engineered to prevent double-booking and race conditions under load.
 
 **Technology Stack**
 
-`Python` `SQL` `PostgreSQL` `Scikit-learn` `Streamlit` `Docker`
+`FastAPI` `PostgreSQL` `Supabase` `Redis` `React` `Render` `Vercel`
 
 **Key Highlights**
-- Customer churn analysis and risk segmentation
-- Logistic Regression and Random Forest model evaluation
-- Stratified 5-fold cross-validation
-- Interactive customer risk analysis dashboard
-- Retention decision simulator for hypothetical revenue impact
+- Multi-replica backend deployed live in production
+- Concurrency-safe seat reservation and lock lifecycle via Redis
+- Cloud PostgreSQL persistence with relational integrity
+- Full-stack React frontend connected to distributed API instances
 
-[↗ View Repository](https://github.com/Vidhanshu17/churnshield-predictive-retention)
+[↗ View Repository](https://github.com/Vidhanshu17/exclusium)
 
 </td>
+<td width="50%" valign="top">
 
+### 🏗️ StockForge — Multi-Tenant Inventory Engine
+
+A multi-tenant warehouse and inventory management backend enforcing strict tenant isolation directly at the database layer.
+
+**Technology Stack**
+
+`Python 3.12` `FastAPI` `PostgreSQL (RLS)` `Alembic` `Docker Compose` `pytest`
+
+**Key Highlights**
+- Database-enforced tenant boundaries using PostgreSQL Row-Level Security
+- Atomic, concurrency-safe inter-warehouse stock transfers
+- Versioned database migrations powered by Alembic
+- Automated `pytest` integration suite inside Docker Compose
+
+[↗ View Repository](https://github.com/Vidhanshu17/stockforge)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 E-Commerce Sales Analysis
+### 📡 webhook-delivery-service
 
-A SQL-driven analytics project designed to answer business
-questions using transactional data.
+An asynchronous webhook dispatch engine built for fault-tolerant event delivery to unreliable downstream endpoints.
 
 **Technology Stack**
 
-`SQL` `PostgreSQL` `Excel`
+`Python` `FastAPI` `AsyncIO` `Redis` `PostgreSQL`
 
 **Key Highlights**
-- Revenue and order analysis
-- Joins, aggregations, and CTEs
-- Customer and product analysis
-- Business-focused SQL queries
+- Cryptographic payload signing with HMAC verification
+- Automated exponential backoff retry scheduling
+- Dead-Letter Queue (DLQ) isolation for failed deliveries
+- Asynchronous worker pipeline decoupled from ingestion APIs
 
-[↗ View Repository](YOUR_ECOMMERCE_PROJECT_URL)
+[↗ View Repository](https://github.com/Vidhanshu17/webhook-delivery-service)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Resume Analyzer
+### 🛡️ ChurnShield — Predictive Retention Engine
 
-A Python-based project exploring resume analysis using natural
-language processing and machine learning techniques.
+An end-to-end containerized customer analytics and churn prediction platform supporting data-driven retention decisions.
 
 **Technology Stack**
 
-`Python` `NLP` `Machine Learning`
+`Python` `SQL` `PostgreSQL` `Scikit-learn` `Streamlit` `Docker`
 
 **Key Highlights**
-- Text preprocessing
-- Resume information extraction
-- Skills and keyword analysis
+- Customer churn analysis and SQL-backed risk segmentation
+- Logistic Regression and Random Forest model evaluation
+- Stratified 5-fold cross-validation pipeline
+- Interactive retention decision simulator packaged in Docker
 
-[↗ View Repository](YOUR_RESUME_ANALYZER_URL)
+[↗ View Repository](https://github.com/Vidhanshu17/churnshield-predictive-retention)
 
 </td>
 </tr>
@@ -159,111 +133,102 @@ language processing and machine learning techniques.
 
 ## 🧠 Technical Arsenal
 
-### 📊 Data Analytics & Business Intelligence
+### ⚙️ Backend & Distributed Systems
 
 <p>
-<img src="https://img.shields.io/badge/Exploratory_Data_Analysis-0A66C2?style=for-the-badge" alt="EDA"/>
-<img src="https://img.shields.io/badge/Data_Cleaning-1572B6?style=for-the-badge" alt="Data Cleaning"/>
-<img src="https://img.shields.io/badge/KPI_Reporting-6C3483?style=for-the-badge" alt="KPI Reporting"/>
-<img src="https://img.shields.io/badge/Business_Intelligence-1F6FEB?style=for-the-badge" alt="BI"/>
-<img src="https://img.shields.io/badge/Data_Validation-238636?style=for-the-badge" alt="Data Validation"/>
-<img src="https://img.shields.io/badge/Trend_Analysis-8957E5?style=for-the-badge" alt="Trend Analysis"/>
+  <img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=10B981" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Pydantic-0F172A?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic"/>
+  <img src="https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge&logoColor=38BDF8" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/AsyncIO-0F172A?style=for-the-badge&logoColor=38BDF8" alt="AsyncIO"/>
+  <img src="https://img.shields.io/badge/Webhooks_%26_HMAC-0F172A?style=for-the-badge&logoColor=818CF8" alt="Webhooks"/>
+  <img src="https://img.shields.io/badge/Concurrency_Control-0F172A?style=for-the-badge&logoColor=38BDF8" alt="Concurrency Control"/>
 </p>
 
 ### 💻 Programming & Query Languages
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python_3.12-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python 3.12"/>
+  <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="SQL"/>
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=818CF8" alt="C++"/>
 </p>
 
-### 🐍 Python Data Ecosystem
+### 🗄️ Databases, Caching & Migrations
 
 <p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Supabase_(RLS)-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=EF4444" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Alembic-0F172A?style=for-the-badge&logoColor=F8FAFC" alt="Alembic"/>
+  <img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8" alt="MySQL"/>
 </p>
 
-### 📈 Visualization & Reporting
+- Multi-tenant isolation with PostgreSQL Row-Level Security (RLS) policies
+- Atomic transactions, row-level locking, and schema migrations via Alembic
+- Redis-backed caching, distributed coordination, and retry queues
+- Complex joins, CTEs, window functions, and analytical SQL views
+
+### 🐳 Containers, Testing & Cloud Deployment
 
 <p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/DAX-E8B923?style=for-the-badge" alt="DAX"/>
-<img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge" alt="Power Query"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker_Compose-0F172A?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/pytest-0F172A?style=for-the-badge&logo=pytest&logoColor=38BDF8" alt="pytest"/>
+  <img src="https://img.shields.io/badge/AWS_Cloud-0F172A?style=for-the-badge&logoColor=FF9900" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Render-0F172A?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render"/>
+  <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Vercel"/>
 </p>
 
-### 🗄️ Databases & SQL Analytics
+### 🎨 Frontend & Data Foundations
 
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=818CF8" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="Power BI"/>
 </p>
-
-- Complex joins, subqueries, CTEs, and window functions
-- Aggregations, conditional logic, and date functions
-- Analytical views and business metric validation
-- Revenue, sales, and customer analysis
-
-### 🔄 Data Preparation & Engineering Fundamentals
-
-<p>
-<img src="https://img.shields.io/badge/ETL_Workflows-34495E?style=for-the-badge" alt="ETL"/>
-<img src="https://img.shields.io/badge/Data_Transformation-2471A3?style=for-the-badge" alt="Data Transformation"/>
-<img src="https://img.shields.io/badge/Data_Quality-117864?style=for-the-badge" alt="Data Quality"/>
-<img src="https://img.shields.io/badge/Relational_Data_Modeling-6C3483?style=for-the-badge" alt="Data Modeling"/>
-</p>
-
-### 🤖 Machine Learning & NLP
-
-<p>
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Natural_Language_Processing-5B4B8A?style=for-the-badge" alt="NLP"/>
-</p>
-
-Areas of interest: text preprocessing, feature extraction, resume
-keyword analysis, and exploratory machine learning workflows.
 
 ### 🛠️ Developer Tools
 
 <p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-<img src="https://img.shields.io/badge/pgAdmin-316192?style=for-the-badge" alt="pgAdmin"/>
+  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/PowerShell-0F172A?style=for-the-badge&logoColor=60A5FA" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/pgAdmin-0F172A?style=for-the-badge&logoColor=38BDF8" alt="pgAdmin"/>
 </p>
 
 ---
 
 ## 💼 Professional Experience
 
-### Data Analyst Intern
+### Software Engineer Intern
 **ArgosMob Tech & AI Pvt Ltd** | Jan 2026 – Mar 2026
 
-- Add your verified responsibilities and analytical deliverables.
-- Highlight the tools and workflows you used.
-- Include measurable outcomes only when supported by actual results.
+- Built automated **Python** and **SQL** extraction scripts to replace manual workflows and streamline backend data pipelines.
+- Implemented validation checks across large operational datasets to catch and resolve data integrity anomalies before downstream ingestion.
+- Shipped targeted website usability improvements alongside internal operational dashboards to improve user workflows and system visibility.
 
 ---
 
 ## 🎓 Certifications
 
-- Add completed certifications with credential links.
-- Include relevant Power BI, SQL, or analytics credentials once earned.
+- **AWS Certified Cloud Practitioner** — *Amazon Web Services* (Mar 2026)
+- **CS50P: Introduction to Programming with Python** — *HarvardX* (Nov 2026)
 
-
+---
 
 <div align="center">
 
 ### 💬 Let's Connect
 
-**DATA → INSIGHTS → DECISIONS**
+**ARCHITECT → BUILD → SCALE**
 
-Open to Data Analyst and Business Intelligence opportunities.
+Open to **Python Backend** and **Software Engineering** internships & full-time roles starting **January 2027**.
 
 *Thanks for visiting my profile!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0B1120&height=90&section=footer" width="100%" alt="Footer Wave"/>
 
 </div>

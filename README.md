@@ -20,7 +20,7 @@
 
 ---
 
-### `// SYSTEM_OVERVIEW`
+### `// SUMMARY`
 
 Final-year B.Tech IT student focused on **Python backend architecture, distributed systems, and production-ready full-stack web apps**. I care about data integrity, concurrency control, clean API contracts, and shipping containerized services that actually run live.
 
